@@ -10,10 +10,11 @@ import { ThemeToggle } from "./ThemeToggle";
  */
 const LINKS = [
   { href: "/market", label: "시세 기록" },
-  { href: "/admin", label: "수집 관리" },
+  { href: "/admin", label: "admin" },
   { href: "/mvp", label: "MVP작" },
   { href: "/recovery", label: "회수율 추이" },
   { href: "/hunting", label: "사냥 기록", active: true },
+  { href: "/boss-loot", label: "보스 분배" },
 ];
 
 export function SiteNav() {
